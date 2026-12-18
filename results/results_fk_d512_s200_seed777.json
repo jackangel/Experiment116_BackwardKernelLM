@@ -1,0 +1,33 @@
+{
+  "mode": "fk",
+  "width": 512,
+  "block": 256,
+  "steps": 200,
+  "seed": 777,
+  "lr": 0.0015,
+  "kernel_lr": 0.015,
+  "inner_lr": 0.01,
+  "kernel": {
+    "source": "kernels/kernel.pt",
+    "fit_val_ce": 4.2873
+  },
+  "curve": [
+    {
+      "step": 100,
+      "val_ce": 4.3333,
+      "train_s": 2.7
+    },
+    {
+      "step": 200,
+      "val_ce": 4.29,
+      "train_s": 5.3
+    }
+  ],
+  "final_val_ce": 4.29,
+  "peak_mib": 425.1,
+  "train_s": 5.3,
+  "kill_bar": 4.291,
+  "strong_bar": 3.91,
+  "kill": false,
+  "strong": false
+}

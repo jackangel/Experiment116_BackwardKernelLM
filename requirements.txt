@@ -1,0 +1,2 @@
+# minimal: BPE tokenization for real corpora (synthetic data needs nothing)
+tokenizers>=0.15
